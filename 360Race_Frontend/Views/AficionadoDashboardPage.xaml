@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_360Race_Frontend.Views.AficionadoDashboardPage"
+             Title="AficionadoDashboardPage">
+    <VerticalStackLayout Padding="20" Spacing="20">
+        <Label 
+            Text="Hola!"
+            FontSize="24"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <Label Text="Tu Nombre:"/>
+        <Label Text="{Binding Usuario.NombreUsuario}" />
+
+        <Label Text="Tu rol"/>
+        <Label Text="{Binding Usuario.Rol}"/>
+
+        <Button Text="Ver Pilotos"/>
+        <Button Text="Ver Equipos"/>
+        <Button Text="Ver Carreras"/>
+        <Button Text="Ver Rankings"/>
+
+    </VerticalStackLayout>
+</ContentPage>

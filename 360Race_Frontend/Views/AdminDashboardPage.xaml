@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_360Race_Frontend.Views.AdminDashboardPage"
+             Title="AdminDashboardPage">
+    <VerticalStackLayout Padding="20" Spacing="20">
+        <Label 
+            Text="Bienvenido a la interfaz de Administrador"
+            FontSize="24"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        
+        <!--Binding enlaza los controles graficos de la interfaz de xaml con
+        las propiedades del view model en este caso muestra los datos del viewmodel
+        en pantalla de manera automatica-->
+        <Label Text="{Binding Usuario.NombreUsuario}"/>
+        <Label Text="{Binding Usuario.Rol}"/>
+
+        <!--En este caso el Binding ejecuta comandos al momento de presionar
+        el boton es decir al momento en que el usuario presione el boton
+        de forma inmmediata se ejecutara el comando IrGestionarUsuariosCommand-->
+        <Button Text="Gestionar Usuarios"
+                Command="{Binding IrGestionarUsuariosCommand}"/>
+
+        <Label Text="Gestionar Pagina"/>
+
+        <Button Text="Pilotos"/>
+        <Button Text="Equipos"/>
+        <Button Text="Carreras"/>
+        <Button Text="Rankings"/>
+
+    </VerticalStackLayout>
+</ContentPage>

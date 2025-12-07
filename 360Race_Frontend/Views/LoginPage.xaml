@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_360Race_Frontend.Views.LoginPage"
+             Title="LoginPage">
+    <VerticalStackLayout Padding="40" Spacing="20">
+        <Label 
+            Text="Inicio de Sesión"
+            FontSize="30"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <Entry Placeholder="Usuario" Text="{Binding NombreUsuario}"/>
+        <!--IsPassword="True" va a codificar la contrasenia por medio de 
+        asteriscos y no permitira que se muestre en la interfaz-->
+        <Entry Placeholder="Contraseña" IsPassword="True" Text="{Binding Password}"/>
+
+        <Button Text="Ingresar" Command="{Binding LoginCommand}"/>
+        
+    </VerticalStackLayout>
+</ContentPage>

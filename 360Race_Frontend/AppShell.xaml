@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="_360Race_Frontend.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:_360Race_Frontend"
+    xmlns:views="clr-namespace:_360Race_Frontend.Views"
+    Title="_360Race_Frontend">
+
+    <ShellContent
+        Title="Login"
+        ContentTemplate="{DataTemplate views:LoginPage}"
+        Route="LoginPage" />
+
+    <ShellContent Route="AdminDashboardPage" ContentTemplate="{DataTemplate views:AdminDashboardPage}"/>
+    <ShellContent Route="AficionadoDashboardPage" ContentTemplate="{DataTemplate views:AficionadoDashboardPage}"/>
+
+    <ShellContent
+        Title="Registro"
+        ContentTemplate="{DataTemplate views:RegistroPage}"
+        Route="RegistroPage"/>
+
+</Shell>

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "360Race_Backend", "360Race_Backend\360Race_Backend.csproj", "{1087D0AF-3153-4C6D-AECF-671166BEE4D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "360Race_Frontend", "360Race_Frontend\360Race_Frontend.csproj", "{AE5A1B2B-0683-4061-BDB3-2E4CCF850888}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1087D0AF-3153-4C6D-AECF-671166BEE4D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1087D0AF-3153-4C6D-AECF-671166BEE4D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1087D0AF-3153-4C6D-AECF-671166BEE4D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1087D0AF-3153-4C6D-AECF-671166BEE4D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE5A1B2B-0683-4061-BDB3-2E4CCF850888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE5A1B2B-0683-4061-BDB3-2E4CCF850888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE5A1B2B-0683-4061-BDB3-2E4CCF850888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE5A1B2B-0683-4061-BDB3-2E4CCF850888}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {874A4811-A745-49B7-BA56-E739A1476EBE}
+	EndGlobalSection
+EndGlobal
